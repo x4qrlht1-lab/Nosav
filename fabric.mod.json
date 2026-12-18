@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "motionmod",
+  "version": "${version}",
+  "name": "Motion Mod",
+  "description": "Kılıçla vururken seçili slottaki eşyanın hasarı/savurması uygulanır.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.motion.MotionMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
